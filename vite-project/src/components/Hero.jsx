@@ -6,7 +6,7 @@ function Hero() {
     <div className='align-center flex items-center justify-between'>
     <div>
       <div className='py-2.5 px-[17px] max-w-[201px] whitespace-nowrap rounded-2xl border
-    border-[#7C3AED1A] bg-rgba(124 58 237,0.3) mb-8 text-[#7C3AED] text-center'> Hello, I'm Mubina</div>
+    border-[#7C3AED1A] bg-rgba(124 58 237,0.3) mb-8 text-[#7C3AED] text-center'> 👋 Hello, I'm Mubina</div>
     <h1 className='text-7xl leading-[72px] text-white w-[365px] mp-[13px]'>Fronted Developer</h1>
       <p className='text-white leading-8 text-2xl mb-8'>
         I build interactive and responsive web experiences
